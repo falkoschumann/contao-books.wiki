@@ -37,7 +37,7 @@ Diese Seite fasst die User Stories als Anforderungen an die Contao-Erweiterung *
 
 *Als Redakteur möchte ich, Ort und Jahr eines Buches angeben.*
 
-  * Ort und Jahr für Buch lassen sich bearbeiten und werden in der Bücherliste angezeigt
+  * Ort und Jahr für Buch lassen sich bearbeiten
 
 **Neues Kapitel anlegen**
 
