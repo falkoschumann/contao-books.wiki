@@ -5,7 +5,7 @@ Diese Seite fasst die User Stories als Anforderungen an die Contao-Erweiterung *
 
 **Neues Buch anlegen**
 
-*Als Redakteur möchte ich, ein Buch mit Titel, Untertitel, Autor, URL-Alias, Ort, Jahr, Sprache, Zusammenfassung, Veröffentlichungsstatus und Tags anlegen.*
+*Als Redakteur möchte ich, ein Buch mit Titel, Untertitel, Autor, Ort, Jahr, Sprache, Zusammenfassung, Veröffentlichungsstatus und Tags anlegen.*
 
   * Ein neues Buch anlegen; nur der Titel ist ein Pflichtfeld, alles andere ist optional
 
