@@ -59,9 +59,16 @@ Diese Seite fasst die User Stories als Anforderungen an die Contao-Erweiterung *
   2. dann die Kopie verschieben und
   3. zum Schluss die verschobene Kopie löschen
 
-**Datenmigration**
+**Brotkrümmelnavigation für Kapitel**
 
-*Als Administrator möchte ich Bücher aus der vorherigen Version der Erweiterung übernehmen, um sie nicht noch mal einpflegen zu müssen.*
+*Als Redakteur, möchte ich in großen Büchern mit Hilfe einer Brotkrümmelnavigation arbeiten, um Teile des Buches leichter im Blick zu haben.*
+
+**Kapitel filtern**
+
+*Als Redakteur möchte ich, die Kapitelstruktur nach Veröffentlichungststatus und Sichtbarkeit filtern, um ein Kapitel zu finden.*
+
+  * Kapitelstruktur im Backend nach Veröffentlichungsstatus und
+  * Sichtbarkeit in verschiedenen Kombinationen einschränken
 
 **Buch kopieren und löschen**
 
@@ -69,6 +76,10 @@ Diese Seite fasst die User Stories als Anforderungen an die Contao-Erweiterung *
 
   1. Ein Buch kopieren und
   2. dann die Kopie löschen
+
+**Datenmigration**
+
+*Als Administrator möchte ich Bücher aus der vorherigen Version der Erweiterung übernehmen, um sie nicht noch mal einpflegen zu müssen.*
 
 **Buch als Inhaltselement nutzbar**
 
@@ -89,14 +100,3 @@ Diese Seite fasst die User Stories als Anforderungen an die Contao-Erweiterung *
 
   * Navigation: Links im Inhaltsverzeichnis springen zum jeweiligen Kapitel
   * Jedes Kapitel hat Vor-, Zurück- und Link zum Inhaltsverzeichnis (Startseite des Buches)
-
-**Brotkrümmelnavigation für Kapitel**
-
-*Als Redakteur, möchte ich in großen Büchern mit Hilfe einer Brotkrümmelnavigation arbeiten, um Teile des Buches leichter im Blick zu haben.*
-
-**Kapitel filtern**
-
-*Als Redakteur möchte ich, die Kapitelstruktur nach Veröffentlichungststatus und Sichtbarkeit filtern, um ein Kapitel zu finden.*
-
-  * Kapitelstruktur im Backend nach Veröffentlichungsstatus und
-  * Sichtbarkeit in verschiedenen Kombinationen einschränken
