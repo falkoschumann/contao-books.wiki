@@ -100,3 +100,9 @@ Diese Seite fasst die User Stories als Anforderungen an die Contao-Erweiterung *
 
   * Navigation: Links im Inhaltsverzeichnis springen zum jeweiligen Kapitel
   * Jedes Kapitel hat Vor-, Zurück- und Link zum Inhaltsverzeichnis (Startseite des Buches)
+
+**Querverweise**
+
+*Als Redakteur möchte ich, in einem Buch auf andere Kapitel verweisen.*
+
+  * Inserttag in einem Kapitel zu einem anderen Kapitel einfügen und im Frontend den Link testen.
